@@ -8,6 +8,13 @@
             "type": "java",
             "name": "TelaLogin",
             "request": "launch",
+            "mainClass": "TelaLogin",
+            "projectName": "Exemplo-Teste-Codigo-Java_e86cf5"
+        },
+        {
+            "type": "java",
+            "name": "TelaLogin",
+            "request": "launch",
             "mainClass": "GbtGemenai.TelaLogin",
             "projectName": "Exemplo-Teste-Codigo-Java_e86cf5"
         },
